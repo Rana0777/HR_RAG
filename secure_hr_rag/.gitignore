@@ -23,6 +23,11 @@ htmlcov/
 # Data & local artifacts
 data/*
 !data/.gitkeep
+!data/HR_RAG.pdf
+!data/vector_store/
+data/vector_store/*
+!data/vector_store/index.faiss
+!data/vector_store/index.pkl
 *.db
 *.sqlite3
 
