@@ -4,7 +4,7 @@
 
 **Ask a question. Find the policy. See the source.**
 
-A conversational HR handbook assistant built with Python, Streamlit, FastAPI, LangChain and LangGraph.
+A conversational HR handbook assistant built with Python, Streamlit, FastAPI, LangChain ,Langsmith and LangGraph.
 
 [![Live demo](https://img.shields.io/badge/Live%20Demo-Open%20Chat-7357D8?style=for-the-badge)](https://hr-rag-streamlit.onrender.com)
 [![API docs](https://img.shields.io/badge/API-Documentation-009688?style=for-the-badge)](https://hr-rag-xr4c.onrender.com/docs)
